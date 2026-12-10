@@ -142,19 +142,27 @@ Project File
 "Company_Network_Task2.pkt"
 
 Conclusion
+
 1-Network Topology
+
 <img width="1047" height="867" alt="Screenshot 2026-12-10 132712" src="https://github.com/user-attachments/assets/a66dc15c-cc77-48ae-98bb-7a38e0d4d2dc" />
 
 NAT and PAT
+
 <img width="662" height="295" alt="Screenshot 2026-12-10 131737" src="https://github.com/user-attachments/assets/be3b650e-8bae-407d-b405-5bb7ce1a2619" />
 
 ACL Testing
+
 <img width="560" height="466" alt="Screenshot 2026-12-10 132151" src="https://github.com/user-attachments/assets/ddadde5b-9daf-47d7-ad70-46c44b92aad3" />
 
 Cloud Security Simulation
+
 Staff Access Allowed
+
 <img width="897" height="872" alt="Screenshot 2026-12-10 132444" src="https://github.com/user-attachments/assets/b6c1f04c-bb76-409e-81d1-bc0d87a45976" />
+
 Guest Access Blocked
+
 <img width="530" height="642" alt="Screenshot 2026-12-10 132628" src="https://github.com/user-attachments/assets/b134bcde-299c-4d04-b147-d4c24e251bcf" />
 
 
